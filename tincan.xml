@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Finding and Re-Using Data</name>
+      <description lang="en-US">As a student you are probably using research data for assignments in which your findings are based on evidence you have gathered. Use this tutorial to help you understand the types of data available for reuse, where to find these data and how to use them in your own research.&lt;br&gt;At the end of this 10-minute tutorial, you will be able to:&lt;ul&gt;&lt;li&gt;Identify what data are and how they can be used for research.&lt;/li&gt;&lt;li&gt;Understand the process of collecting data.&lt;/li&gt;&lt;li&gt;Understand &amp;nbsp;best practice in re-using data.&lt;/li&gt;&lt;li&gt;Identify reliable sources of data for your assignments and research.&lt;/li&gt;&lt;/ul&gt;Click on the Start Tutorial button above to begin.</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/7cWZv4d32GvwelhO3WGzpEvK_sAOlurb" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Lesson Navigation and Accessibility Features/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/dK4NIze2XBxzqyzdaCM1XlXORu96H1BZ" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Key Concepts/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/VMS5bR2O1PVhXomKG-dgR3n0Ys7lxSlJ" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Types of Data/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/lK2-owlKVNybfCeYrU1HzsXdfgtljH5M" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Re-Using Data/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/q2yDf2kCN_djJ2d-7eq9KjeNd-x6eAN0" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Finding Data/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/mcfr8XYtEbPhUUz7GGarzE40ET2JJan8" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Finding &amp; Reusing Data Quiz/quiz</name>
+      <description lang="en-US"></description>
+    </activity>
+                                  
+<activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/mcfr8XYtEbPhUUz7GGarzE40ET2JJan8/cl4mmbojt00282a6htxizmmd6" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What are secondary data?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl4mmbojt00292a6hqcmgpyg0</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl4mmbojt00292a6hqcmgpyg0</id>
+    <description lang="en-US">Secondary data are data collected by someone else for some other purpose.&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl4mmbojt002a2a6hp8im0467</id>
+    <description lang="en-US">Secondary data are data collected by a researcher for specific research purposes.&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/mcfr8XYtEbPhUUz7GGarzE40ET2JJan8/cl4mmbojt002b2a6hy3f19wvl" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Quantitative data.....</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl4mmbojt002c2a6hcoqwdhmy</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl4mmbojt002c2a6hcoqwdhmy</id>
+    <description lang="en-US">&amp;hellip; expresses data statistically or numerically.&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl4mmbojt002e2a6hbqlbux7w</id>
+    <description lang="en-US">&amp;hellip; are not numerical and capture the quality of people&amp;rsquo;s behaviour, experiences and views.&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/mcfr8XYtEbPhUUz7GGarzE40ET2JJan8/cl6bxj1ty001o2a6huqh8hgis" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following is a disadvantage of reusing existing data?&amp;nbsp;</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl6bxj1ty001r2a6hji5s9jxy</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl6bxj1ty001p2a6hn96nubsz</id>
+    <description lang="en-US">People can spend the bulk of their time analysing data&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl6bxj1ty001r2a6hji5s9jxy</id>
+    <description lang="en-US">Particular information that you need may not have been collected</description>
+  </component>
+    <component>
+    <id>choice_cl6bxj1ty001s2a6hj3swjadh</id>
+    <description lang="en-US">There is a huge breadth of data available&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl6bxj1ty001q2a6hwd5z3dnt</id>
+    <description lang="en-US">&lt;br&gt;There is a lot of data available, even in an Irish context </description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/mcfr8XYtEbPhUUz7GGarzE40ET2JJan8/cl6gmiswf004s2a6qd4a32kwr" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following are NOT a common type of documentation for research data?&amp;nbsp;</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl6gmk8xr004v2a6q7j9gfzpn</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl6gmiswf004t2a6qceuoiehn</id>
+    <description lang="en-US">Blank questionnaires&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl6gmiswf004u2a6qnwx9j6tu</id>
+    <description lang="en-US">Database schemas&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl6gmk8xr004v2a6q7j9gfzpn</id>
+    <description lang="en-US">Passport</description>
+  </component>
+    <component>
+    <id>choice_cl6gmkl75004w2a6qjufrkhv3</id>
+    <description lang="en-US">Methodology reports</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/HLHNFOgvE5cCB0zUVTkB4VU1dHQtyOGY" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://bKwvjH5REqbHtmr_dzas4Tel1rlQJlr5_rise/tySwoA9u_kCRbUtx8Hn-FUFTP0JpVmu9" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
